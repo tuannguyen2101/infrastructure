@@ -1,0 +1,126 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="lMoDe_uPrMRnkrtFAhX2">
+    <mxGraphModel dx="1174" dy="952" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-61" parent="1" style="swimlane;swimlaneCorners=1;startSize=0;rounded=0;strokeColor=#000000;strokeWidth=1;align=left;verticalAlign=top;fontFamily=Helvetica;fontSize=13;fontColor=#1B1F24;fontStyle=0;fillColor=#F7F8FA;" value="Microservices" vertex="1">
+          <mxGeometry height="172.5" width="590" x="190" y="767.5" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;sketch=0;" value="Client&lt;div&gt;User/Mobile/Web&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Internet" vertex="1">
+          <mxGeometry height="60" width="120" x="160" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="DNS / CDN / DDoS Protection" vertex="1">
+          <mxGeometry height="60" width="210" x="380" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="WAF / Bot Protection" vertex="1">
+          <mxGeometry height="60" width="210" x="380" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Public Load Balancer" vertex="1">
+          <mxGeometry height="60" width="210" x="500" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Edge Wirewall / Network Firewall" vertex="1">
+          <mxGeometry height="60" width="210" x="500" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Reverse Proxy /&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215));&quot;&gt;API Gateway&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="210" x="500" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-31" parent="1" style="swimlane;swimlaneCorners=1;startSize=0;strokeColor=#000000;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#F7F8FA;align=right;fontStyle=0;verticalAlign=top;rounded=0;" value="DMZ / Public Network" vertex="1">
+          <mxGeometry height="310" width="395" x="407.5" y="220" as="geometry">
+            <mxRectangle height="40" width="50" x="407.5" y="240" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-37" parent="1" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;kubernetesLabel=1;prIcon=ing;labelPerimeter=1;" value="Ingress Controller&lt;div&gt;/ Gateway API&lt;/div&gt;" vertex="1">
+          <mxGeometry height="48" width="50" x="590" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-47" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="186" width="250" x="500" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-29" connectable="0" parent="yi_VREiq-Bv-Sz1MJN1u-47" style="group" value="" vertex="1">
+          <mxGeometry height="138" width="170" x="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-16" parent="yi_VREiq-Bv-Sz1MJN1u-29" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=svc;labelPerimeter=1;" value="Service" vertex="1">
+          <mxGeometry height="48" width="50" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-17" parent="yi_VREiq-Bv-Sz1MJN1u-29" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=pod;labelPerimeter=1;" value="Pod" vertex="1">
+          <mxGeometry height="48" width="50" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-20" parent="yi_VREiq-Bv-Sz1MJN1u-29" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=pod;labelPerimeter=1;" value="Pod" vertex="1">
+          <mxGeometry height="48" width="50" x="60" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-21" parent="yi_VREiq-Bv-Sz1MJN1u-29" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=pod;labelPerimeter=1;" value="Pod" vertex="1">
+          <mxGeometry height="48" width="50" x="120" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-25" edge="1" parent="yi_VREiq-Bv-Sz1MJN1u-29" source="yi_VREiq-Bv-Sz1MJN1u-16" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidLanes=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=0.28;exitY=0.99;exitDx=0;exitDy=0;exitPerimeter=0;" target="yi_VREiq-Bv-Sz1MJN1u-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-26" edge="1" parent="yi_VREiq-Bv-Sz1MJN1u-29" source="yi_VREiq-Bv-Sz1MJN1u-16" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidLanes=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=0.72;exitY=0.99;exitDx=0;exitDy=0;exitPerimeter=0;" target="yi_VREiq-Bv-Sz1MJN1u-21">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="338" y="60" as="sourcePoint" />
+            <mxPoint x="300" y="102" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-27" edge="1" parent="yi_VREiq-Bv-Sz1MJN1u-29" source="yi_VREiq-Bv-Sz1MJN1u-16" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidLanes=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="yi_VREiq-Bv-Sz1MJN1u-20">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="338" y="60" as="sourcePoint" />
+            <mxPoint x="300" y="102" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-43" parent="yi_VREiq-Bv-Sz1MJN1u-47" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;kubernetesLabel=1;prIcon=hpa;labelPerimeter=1;rounded=0;strokeWidth=1;align=right;fontFamily=Helvetica;fontSize=13;fontColor=#1B1F24;fontStyle=0;" value="" vertex="1">
+          <mxGeometry height="48" width="50" x="200" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-46" parent="yi_VREiq-Bv-Sz1MJN1u-47" style="swimlane;swimlaneCorners=1;startSize=0;rounded=0;strokeColor=#000000;strokeWidth=1;align=right;verticalAlign=top;fontFamily=Helvetica;fontSize=13;fontColor=#1B1F24;fontStyle=0;fillColor=#F7F8FA;" value="" vertex="1">
+          <mxGeometry height="117" width="250" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-49" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="186" width="250" x="220" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-50" connectable="0" parent="yi_VREiq-Bv-Sz1MJN1u-49" style="group" value="" vertex="1">
+          <mxGeometry height="138" width="170" x="30" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-51" parent="yi_VREiq-Bv-Sz1MJN1u-50" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=svc;labelPerimeter=1;" value="Service" vertex="1">
+          <mxGeometry height="48" width="50" x="60" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-52" parent="yi_VREiq-Bv-Sz1MJN1u-50" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=pod;labelPerimeter=1;" value="Pod" vertex="1">
+          <mxGeometry height="48" width="50" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-53" parent="yi_VREiq-Bv-Sz1MJN1u-50" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=pod;labelPerimeter=1;" value="Pod" vertex="1">
+          <mxGeometry height="48" width="50" x="60" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-54" parent="yi_VREiq-Bv-Sz1MJN1u-50" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;prIcon=pod;labelPerimeter=1;" value="Pod" vertex="1">
+          <mxGeometry height="48" width="50" x="120" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-55" edge="1" parent="yi_VREiq-Bv-Sz1MJN1u-50" source="yi_VREiq-Bv-Sz1MJN1u-51" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidLanes=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=0.28;exitY=0.99;exitDx=0;exitDy=0;exitPerimeter=0;" target="yi_VREiq-Bv-Sz1MJN1u-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-56" edge="1" parent="yi_VREiq-Bv-Sz1MJN1u-50" source="yi_VREiq-Bv-Sz1MJN1u-51" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidLanes=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=0.72;exitY=0.99;exitDx=0;exitDy=0;exitPerimeter=0;" target="yi_VREiq-Bv-Sz1MJN1u-54">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="338" y="60" as="sourcePoint" />
+            <mxPoint x="300" y="102" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-57" edge="1" parent="yi_VREiq-Bv-Sz1MJN1u-50" source="yi_VREiq-Bv-Sz1MJN1u-51" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidLanes=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="yi_VREiq-Bv-Sz1MJN1u-53">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="338" y="60" as="sourcePoint" />
+            <mxPoint x="300" y="102" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-58" parent="yi_VREiq-Bv-Sz1MJN1u-49" style="aspect=fixed;sketch=0;html=1;dashed=0;whitespace=wrap;verticalLabelPosition=bottom;verticalAlign=top;fillColor=#2875E2;strokeColor=#ffffff;points=[[0.005,0.63,0],[0.1,0.2,0],[0.9,0.2,0],[0.5,0,0],[0.995,0.63,0],[0.72,0.99,0],[0.5,1,0],[0.28,0.99,0]];shape=mxgraph.kubernetes.icon2;kubernetesLabel=1;prIcon=hpa;labelPerimeter=1;rounded=0;strokeWidth=1;align=right;fontFamily=Helvetica;fontSize=13;fontColor=#1B1F24;fontStyle=0;" value="" vertex="1">
+          <mxGeometry height="48" width="50" x="200" y="138" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-59" parent="yi_VREiq-Bv-Sz1MJN1u-49" style="swimlane;swimlaneCorners=1;startSize=0;rounded=0;strokeColor=#000000;strokeWidth=1;align=right;verticalAlign=top;fontFamily=Helvetica;fontSize=13;fontColor=#1B1F24;fontStyle=0;fillColor=#F7F8FA;" value="" vertex="1">
+          <mxGeometry height="117" width="250" y="69" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-62" edge="1" parent="1" source="yi_VREiq-Bv-Sz1MJN1u-37" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.28;exitY=0.99;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.9;entryY=0.2;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="yi_VREiq-Bv-Sz1MJN1u-51">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yi_VREiq-Bv-Sz1MJN1u-63" edge="1" parent="1" source="yi_VREiq-Bv-Sz1MJN1u-37" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="yi_VREiq-Bv-Sz1MJN1u-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
